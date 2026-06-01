@@ -1,0 +1,16 @@
+Metric,Value
+Total Students,883
+Total Features,26
+Class 0 (Low Eng.),442
+Class 1 (High Eng.),441
+Class Balance,0.499
+Train Size,706
+Test Size,177
+KG Nodes,8535
+KG Edges,24264
+Avg Actions/Student,380.0
+Avg Response Time (s),10.39
+Avg Session (min),20790.8
+Multimodal Feats,"6 (audio, video, platform, source, …)"
+Affect Proxy Feats,"5 (quit_rate, erase_rate, hesitation, …)"
+KG Feats,"2 (pagerank, degree)"

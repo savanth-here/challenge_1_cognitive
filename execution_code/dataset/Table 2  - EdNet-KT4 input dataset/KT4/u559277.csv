@@ -1,0 +1,7 @@
+timestamp,action_type,item_id,cursor_time,source,user_answer,platform
+1554441672104,enter,b4115,,diagnosis,,web
+1554441736733,respond,q5583,,diagnosis,d,web
+1554441737846,submit,b4115,,diagnosis,,web
+1554441741136,enter,b3991,,diagnosis,,web
+1554441748065,respond,q5459,,diagnosis,b,web
+1554441749297,submit,b3991,,diagnosis,,web

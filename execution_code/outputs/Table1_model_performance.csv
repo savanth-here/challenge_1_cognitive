@@ -1,0 +1,8 @@
+Model,Accuracy,Precision,Recall,F1-Score,AUC-ROC,Specificity
+"Proposed Hybrid
+(Trans+LSTM+KG)",0.9718,0.9560,0.9886,0.9721,0.9963,0.9551
+Transformer,0.9718,0.9560,0.9886,0.9721,0.9976,0.9551
+LSTM,0.9887,0.9886,0.9886,0.9886,0.9986,0.9888
+Gradient Boosting,0.9718,0.9560,0.9886,0.9721,0.9953,0.9551
+Random Forest,0.9718,0.9663,0.9773,0.9718,0.9926,0.9663
+Logistic Regression,0.9153,0.8925,0.9432,0.9171,0.9358,0.8876

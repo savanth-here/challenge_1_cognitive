@@ -1,0 +1,10 @@
+timestamp,action_type,item_id,cursor_time,source,user_answer,platform
+1558509864187,enter,b2862,,diagnosis,,mobile
+1558509892501,respond,q4330,,diagnosis,c,mobile
+1558509900481,submit,b2862,,diagnosis,,mobile
+1558509900553,enter,b4680,,diagnosis,,mobile
+1558509927274,respond,q6148,,diagnosis,a,mobile
+1558509933238,submit,b4680,,diagnosis,,mobile
+1558509933326,enter,b5751,,diagnosis,,mobile
+1558509961400,respond,q8400,,diagnosis,c,mobile
+1558509965661,submit,b5751,,diagnosis,,mobile

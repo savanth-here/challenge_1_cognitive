@@ -1,0 +1,7 @@
+Model,Parameters,Time (s),Epochs,LR,Optimizer,Architecture
+Proposed Hybrid,"496,387",16.12,60,0.001,AdamW,BiLSTM+Trans+KG+Attn
+Transformer,"70,818",5.56,60,0.002,AdamW,Trans Encoder
+LSTM,"37,154",2.44,60,0.002,AdamW,LSTM
+Gradient Boosting,~50K,N/A,N/A,N/A,N/A,GBT (depth=5)
+Random Forest,~200 trees,N/A,N/A,N/A,N/A,RF (depth=10)
+Logistic Regression,~26,N/A,N/A,N/A,N/A,L2 Regularized

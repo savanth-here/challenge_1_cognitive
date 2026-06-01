@@ -1,0 +1,11 @@
+timestamp,action_type,item_id,cursor_time,source,user_answer,platform
+1541843845803,enter,b4550,,diagnosis,,web
+1541843847933,respond,q6018,,diagnosis,c,web
+1541843848548,submit,b4550,,diagnosis,,web
+1541843849403,enter,b4550,,diagnosis,,web
+1541843852769,respond,q6018,,diagnosis,c,web
+1541843854920,erase_choice,q6018,,diagnosis,c,web
+1541843855702,undo_erase_choice,q6018,,diagnosis,c,web
+1541843856227,erase_choice,q6018,,diagnosis,c,web
+1541843865850,respond,q6018,,diagnosis,d,web
+1541843866453,submit,b4550,,diagnosis,,web

@@ -1,0 +1,4 @@
+timestamp,action_type,item_id,cursor_time,source,user_answer,platform
+1567710133078,enter,b7012,,diagnosis,,web
+1567710169261,respond,q9661,,diagnosis,a,web
+1567710170008,submit,b7012,,diagnosis,,web

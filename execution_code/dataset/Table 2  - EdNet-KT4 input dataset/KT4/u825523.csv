@@ -1,0 +1,16 @@
+timestamp,action_type,item_id,cursor_time,source,user_answer,platform
+1574422615808,enter,b3928,,diagnosis,,mobile
+1574422676055,respond,q5396,,diagnosis,c,mobile
+1574422682444,submit,b3928,,diagnosis,,mobile
+1574422682549,enter,b4870,,diagnosis,,mobile
+1574422734644,respond,q6338,,diagnosis,d,mobile
+1574422739464,submit,b4870,,diagnosis,,mobile
+1574422739565,enter,b1195,,diagnosis,,mobile
+1574422740553,play_audio,b1195,0,diagnosis,,mobile
+1574422757633,pause_audio,b1195,14863,diagnosis,,mobile
+1574422765876,erase_choice,q1195,,diagnosis,c,mobile
+1574422768298,erase_choice,q1195,,diagnosis,a,mobile
+1574422773574,submit,b1195,,diagnosis,,mobile
+1574422773674,enter,b6479,,diagnosis,,mobile
+1574422818905,respond,q9128,,diagnosis,b,mobile
+1574422822902,submit,b6479,,diagnosis,,mobile

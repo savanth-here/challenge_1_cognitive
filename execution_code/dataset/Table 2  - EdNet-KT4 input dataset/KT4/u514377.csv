@@ -1,0 +1,6 @@
+timestamp,action_type,item_id,cursor_time,source,user_answer,platform
+1551090677766,enter,b2594,,diagnosis,,web
+1551097686766,erase_choice,q4062,,diagnosis,b,web
+1551097691873,erase_choice,q4062,,diagnosis,c,web
+1551097693318,respond,q4062,,diagnosis,d,web
+1551097694355,submit,b2594,,diagnosis,,web

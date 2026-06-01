@@ -1,0 +1,11 @@
+timestamp,action_type,item_id,cursor_time,source,user_answer,platform
+1546174260112,enter,b3141,,diagnosis,,mobile
+1546174275054,erase_choice,q4609,,diagnosis,b,mobile
+1546174288884,erase_choice,q4609,,diagnosis,d,mobile
+1546174293778,erase_choice,q4609,,diagnosis,c,mobile
+1546174301268,submit,b3141,,diagnosis,,mobile
+1546174301355,enter,b4738,,diagnosis,,mobile
+1546174315921,erase_choice,q6206,,diagnosis,b,mobile
+1546174319981,erase_choice,q6206,,diagnosis,a,mobile
+1546174322183,erase_choice,q6206,,diagnosis,c,mobile
+1546174326550,submit,b4738,,diagnosis,,mobile

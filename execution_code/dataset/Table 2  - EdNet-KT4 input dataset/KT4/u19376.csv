@@ -1,0 +1,9 @@
+timestamp,action_type,item_id,cursor_time,source,user_answer,platform
+1567607237366,enter,b4343,,diagnosis,,mobile
+1567607256597,erase_choice,q5811,,diagnosis,d,mobile
+1567607261817,erase_choice,q5811,,diagnosis,c,mobile
+1567607263085,respond,q5811,,diagnosis,b,mobile
+1567607270437,submit,b4343,,diagnosis,,mobile
+1567607270486,enter,b4775,,diagnosis,,mobile
+1567607281745,respond,q6243,,diagnosis,b,mobile
+1567607286666,submit,b4775,,diagnosis,,mobile
